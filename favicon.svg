@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#F05B35"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#f05b35"/>
   <text
-    x="32"
-    y="45"
+    x="50"
+    y="69"
     text-anchor="middle"
-    font-family="Arial,sans-serif"
-    font-size="44"
-    font-weight="bold"
-    fill="#FFFFFF">J</text>
+    font-family="Arial, sans-serif"
+    font-size="65"
+    font-weight="800"
+    fill="#fffdf8"
+  >J</text>
 </svg>
